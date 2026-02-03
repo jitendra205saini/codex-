@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PDF to Word Converter</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>PDF → Word Converter</h1>
+      <p>Upload a PDF and receive a .docx file. Max size: {{ max_size_mb }} MB.</p>
+      <form class="upload-form" action="/convert" method="post" enctype="multipart/form-data">
+        <label class="file-input">
+          <input type="file" name="file" accept="application/pdf" required />
+          <span>Select PDF</span>
+        </label>
+        <button type="submit">Convert to Word</button>
+      </form>
+      <ul>
+        <li>Free and open-source conversion powered by pdf2docx.</li>
+        <li>Your file is processed in memory and deleted after conversion.</li>
+      </ul>
+    </main>
+  </body>
+</html>
